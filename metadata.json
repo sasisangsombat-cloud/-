@@ -1,0 +1,6 @@
+{
+  "name": "MONEY TRACKER – Daily Income & Expense",
+  "description": "แอปพลิเคชันบันทึกรายรับรายจ่ายประจำวัน วิเคราะห์พฤติกรรมการใช้จ่าย วางแผนงบประมาณ เป้าหมายการออม และจัดการกระเป๋าเงินส่วนตัว",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
